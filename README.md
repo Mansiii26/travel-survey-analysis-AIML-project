@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.7%2B-blue?style=flat-square&logo=python&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Classification-green?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-orange?style=flat-square&logo=pandas&logoColor=white)
-![Google Colab](https://colab.research.google.com/drive/1e1rjoUh0tC4Q90E7t0sBx7v2Jw84CVbG)
+[![Google Colab](https://img.shields.io/badge/Google%20Colab-Open%20Notebook-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/Mansiii26/travel-survey-analysis-AIML-project/blob/main/travel_survey_analysis.ipynb)
 ![Industry](https://img.shields.io/badge/Industry-Travel%20%26%20Transportation-blue?style=flat-square&logo=airplane&logoColor=white)
 ![Project Type](https://img.shields.io/badge/Project-Customer%20Analytics-purple?style=flat-square&logo=chart-line&logoColor=white)
 
